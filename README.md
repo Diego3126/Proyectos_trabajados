@@ -1,1 +1,11 @@
-# Proyectos_trabajados
+# Proyectos trabajados
+- https://github.com/Diego3126/Menu_RAumentada.git
+- https://github.com/Diego3126/study_manager.git
+- https://github.com/Diego3126/parcial_2_datos_abiertos.git
+- https://github.com/Diego3126/parcial_2.git
+- https://github.com/Diego3126/residuos_uceva.git
+- https://github.com/Diego3126/pedido-service-async.git
+- https://github.com/Diego3126/producto-service-async.git
+- https://github.com/Diego3126/eureka-server.git
+- https://github.com/Diego3126/libreria-service.git
+- https://github.com/Diego3126/pedido-service.git
